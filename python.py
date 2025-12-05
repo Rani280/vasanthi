@@ -1,0 +1,1 @@
+print("rani is bueaty")
